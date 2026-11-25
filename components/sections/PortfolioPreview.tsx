@@ -5,7 +5,7 @@ import type { CaseStudy } from "@/lib/content/types";
 
 export function PortfolioPreview({ caseStudies }: { caseStudies: CaseStudy[] }) {
   return (
-    <section className="section-padding bg-offwhite">
+    <section className="section-padding bg-lavender">
       <div className="container-content">
         <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
           <div>

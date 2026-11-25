@@ -52,7 +52,7 @@ export default async function CareersPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-offwhite">
+      <section className="section-padding bg-lavender">
         <div className="container-content">
           <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">Open roles</h2>
           <div className="mt-8 divide-y divide-ink/10 rounded-card border border-ink/10 bg-white">

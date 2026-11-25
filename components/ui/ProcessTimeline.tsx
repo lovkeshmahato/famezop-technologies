@@ -8,10 +8,13 @@ export function ProcessTimeline({ steps }: { steps: { step: string; description:
 
   return (
     <div className="relative">
-      <div className="absolute left-[15px] top-2 h-[calc(100%-16px)] w-px bg-ink/10 sm:left-1/2 sm:-translate-x-1/2" aria-hidden />
+      <div
+        className="absolute left-[15px] top-2 h-[calc(100%-16px)] w-0 border-l-2 border-dashed border-ink/15 sm:left-1/2 sm:-translate-x-1/2"
+        aria-hidden
+      />
       {!reduced && (
         <motion.div
-          className="absolute left-[15px] top-2 w-px origin-top bg-blue sm:left-1/2 sm:-translate-x-1/2"
+          className="absolute left-[15px] top-2 w-0 origin-top border-l-2 border-dashed border-blue sm:left-1/2 sm:-translate-x-1/2"
           initial={{ height: 0 }}
           whileInView={{ height: "calc(100% - 16px)" }}
           viewport={{ once: true, amount: 0.1 }}
@@ -31,7 +34,7 @@ export function ProcessTimeline({ steps }: { steps: { step: string; description:
               }`}
             >
               <span
-                className={`absolute left-[1px] top-0 flex h-7 w-7 items-center justify-center rounded-full border-2 border-blue bg-white text-[10px] font-bold text-blue ${
+                className={`absolute left-[1px] top-0 flex h-7 w-7 items-center justify-center rounded-full bg-blue text-[10px] font-bold text-white shadow-soft-sm ${
                   isEven ? "sm:left-auto sm:-right-[14px]" : "sm:-left-[14px]"
                 }`}
                 aria-hidden

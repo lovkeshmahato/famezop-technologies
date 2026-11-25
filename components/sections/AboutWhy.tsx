@@ -5,7 +5,7 @@ import { processSteps } from "@/lib/content/misc";
 
 export function AboutWhy() {
   return (
-    <section className="section-padding bg-offwhite">
+    <section className="section-padding bg-lavender">
       <div className="container-content">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
           <div className="lg:col-span-5">

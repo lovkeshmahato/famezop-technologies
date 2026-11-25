@@ -55,7 +55,7 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-offwhite">
+      <section className="section-padding bg-lavender">
         <div className="container-content">
           <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">How we work</h2>
           <div className="mt-10">
@@ -102,7 +102,7 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <section className="section-padding bg-offwhite">
+      <section className="section-padding bg-lavender">
         <div className="container-content">
           <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">Why clients choose us</h2>
           <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">

@@ -12,7 +12,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { CTASection } from "@/components/sections/CTASection";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { Button } from "@/components/ui/Button";
-import { Check } from "lucide-react";
+import { CheckItem } from "@/components/ui/CheckItem";
 import { getAllFaqs } from "@/lib/content/faqs";
 
 export const revalidate = 60;
@@ -79,10 +79,9 @@ export default async function ServiceDetailPage({ params }: { params: { slug: st
             <h2 className="mt-12 font-heading text-2xl font-semibold text-ink">What&apos;s included</h2>
             <ul className="mt-4 space-y-3">
               {service.included.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-ink/80">
-                  <Check className="mt-0.5 h-4 w-4 shrink-0 text-blue" />
+                <CheckItem key={item} className="text-sm text-ink/80">
                   {item}
-                </li>
+                </CheckItem>
               ))}
             </ul>
           </div>
@@ -101,7 +100,7 @@ export default async function ServiceDetailPage({ params }: { params: { slug: st
         </div>
       </section>
 
-      <section className="section-padding bg-offwhite">
+      <section className="section-padding bg-lavender">
         <div className="container-content">
           <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">
             Our process for {service.title.toLowerCase()}
@@ -126,7 +125,7 @@ export default async function ServiceDetailPage({ params }: { params: { slug: st
       )}
 
       {related.length > 0 && (
-        <section className="section-padding bg-offwhite">
+        <section className="section-padding bg-lavender">
           <div className="container-content">
             <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">Related services</h2>
             <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">

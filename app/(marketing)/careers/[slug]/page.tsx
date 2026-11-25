@@ -5,6 +5,7 @@ import { getAllJobs, fetchJobBySlug } from "@/lib/content/jobs";
 import { buildMetadata, breadcrumbJsonLd, jobPostingJsonLd, jsonLdScript } from "@/lib/seo";
 import { PageHeroBanner } from "@/components/ui/PageHeroBanner";
 import { JobApplicationForm } from "@/components/ui/JobApplicationForm";
+import { CheckItem } from "@/components/ui/CheckItem";
 
 export const revalidate = 60;
 
@@ -77,20 +78,18 @@ export default async function JobDetailPage({ params }: { params: { slug: string
             <h2 className="mt-10 font-heading text-xl font-semibold text-ink">Responsibilities</h2>
             <ul className="mt-4 space-y-3">
               {job.responsibilities.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-ink/80">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue" />
+                <CheckItem key={item} className="text-sm text-ink/80">
                   {item}
-                </li>
+                </CheckItem>
               ))}
             </ul>
 
             <h2 className="mt-10 font-heading text-xl font-semibold text-ink">Requirements</h2>
             <ul className="mt-4 space-y-3">
               {job.requirements.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-sm text-ink/80">
-                  <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-blue" />
+                <CheckItem key={item} className="text-sm text-ink/80">
                   {item}
-                </li>
+                </CheckItem>
               ))}
             </ul>
           </div>

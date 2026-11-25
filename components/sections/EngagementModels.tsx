@@ -4,7 +4,7 @@ import { engagementModels } from "@/lib/content/misc";
 
 export function EngagementModels() {
   return (
-    <section className="section-padding bg-offwhite">
+    <section className="section-padding bg-lavender">
       <div className="container-content">
         <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-blue">Engagement models</p>
         <AnimatedText

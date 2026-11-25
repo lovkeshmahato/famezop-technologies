@@ -9,7 +9,7 @@ import { PageHeroBanner } from "@/components/ui/PageHeroBanner";
 import { ServiceCard } from "@/components/ui/ServiceCard";
 import { CaseStudyCard } from "@/components/ui/CaseStudyCard";
 import { CTASection } from "@/components/sections/CTASection";
-import { ArrowRight } from "lucide-react";
+import { CheckItem } from "@/components/ui/CheckItem";
 
 export const revalidate = 60;
 
@@ -74,10 +74,9 @@ export default async function IndustryDetailPage({ params }: { params: { slug: s
             <h2 className="font-heading text-xl font-semibold text-ink">How we help</h2>
             <ul className="mt-4 space-y-3">
               {industry.solutions.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm leading-relaxed text-ink/80">
-                  <ArrowRight className="mt-0.5 h-4 w-4 shrink-0 text-blue" />
+                <CheckItem key={item} className="text-sm leading-relaxed text-ink/80">
                   {item}
-                </li>
+                </CheckItem>
               ))}
             </ul>
           </div>
@@ -85,7 +84,7 @@ export default async function IndustryDetailPage({ params }: { params: { slug: s
       </section>
 
       {relatedCaseStudies.length > 0 && (
-        <section className="section-padding bg-offwhite">
+        <section className="section-padding bg-lavender">
           <div className="container-content">
             <h2 className="font-heading text-2xl font-semibold text-ink sm:text-3xl">
               {industry.title} case studies

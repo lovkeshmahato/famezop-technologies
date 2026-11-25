@@ -12,6 +12,9 @@ const config: Config = {
       colors: {
         white: "#FFFFFF",
         offwhite: "#F6F8FB",
+        // Soft blue-tinted section background, used to alternate with white
+        // and ink for a more deliberate section rhythm (à la Synck).
+        lavender: "#EEF1FD",
         ink: "#0A0A0B",
         blue: {
           DEFAULT: "#0052FF",

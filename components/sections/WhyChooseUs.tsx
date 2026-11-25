@@ -1,3 +1,4 @@
+import { Check } from "lucide-react";
 import { AnimatedText } from "@/components/animations/AnimatedText";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 import { differentiators } from "@/lib/content/misc";
@@ -24,7 +25,9 @@ export function WhyChooseUs() {
         <div className="mt-12 grid grid-cols-1 gap-px overflow-hidden rounded-card bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
           {differentiators.map((item, i) => (
             <ScrollReveal key={item.title} delay={i * 0.05} className="bg-ink p-7">
-              <div className="mb-4 h-8 w-8 rounded-full border border-blue/40 bg-blue/10" />
+              <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-blue">
+                <Check className="h-4 w-4 text-white" strokeWidth={3} />
+              </div>
               <p className="font-heading text-base font-semibold text-white">{item.title}</p>
               <p className="mt-2 text-sm leading-relaxed text-white/60">{item.description}</p>
             </ScrollReveal>

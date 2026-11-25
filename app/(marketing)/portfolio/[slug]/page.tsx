@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Quote } from "lucide-react";
+import { Quote } from "lucide-react";
 import { getAllCaseStudies, fetchCaseStudyBySlug, fetchCaseStudies } from "@/lib/content/case-studies";
 import { buildMetadata, breadcrumbJsonLd, articleJsonLd, jsonLdScript } from "@/lib/seo";
 import { CTASection } from "@/components/sections/CTASection";
+import { CircleArrowButton } from "@/components/ui/CircleArrowButton";
 import { Counter } from "@/components/animations/Counter";
 import { ScrollReveal } from "@/components/animations/ScrollReveal";
 
@@ -123,7 +124,7 @@ export default async function CaseStudyDetailPage({ params }: { params: { slug: 
         </div>
       </section>
 
-      <section className="section-padding bg-offwhite">
+      <section className="section-padding bg-lavender">
         <div className="container-content">
           <h2 className="font-heading text-xl font-semibold text-ink">Results</h2>
           <div className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3">
@@ -149,19 +150,13 @@ export default async function CaseStudyDetailPage({ params }: { params: { slug: 
         </section>
       )}
 
-      <section className="border-t border-ink/10 bg-offwhite py-16">
+      <section className="border-t border-ink/10 bg-lavender py-16">
         <div className="container-content flex items-center justify-between">
           <div>
             <p className="text-xs font-semibold uppercase tracking-wider text-gray-body">Next case study</p>
             <p className="mt-2 font-heading text-xl font-semibold text-ink">{next.title}</p>
           </div>
-          <Link
-            href={`/portfolio/${next.slug}`}
-            className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-ink/15 text-ink transition-colors hover:border-blue hover:text-blue"
-            aria-label={`View case study: ${next.title}`}
-          >
-            <ArrowRight className="h-5 w-5" />
-          </Link>
+          <CircleArrowButton href={`/portfolio/${next.slug}`} aria-label={`View case study: ${next.title}`} className="h-12 w-12" />
         </div>
       </section>
 

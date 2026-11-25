@@ -16,7 +16,7 @@ type BaseProps = {
 
 const variantClasses: Record<Variant, string> = {
   primary: "bg-blue text-white hover:bg-blue/90 shadow-soft-sm",
-  secondary: "border border-ink/15 text-ink hover:border-ink/40 bg-white",
+  secondary: "bg-blue-soft text-blue hover:bg-blue/15",
   ghost: "text-ink hover:text-blue",
   dark: "bg-white text-ink hover:bg-white/90",
 };
@@ -27,7 +27,7 @@ const sizeClasses: Record<Size, string> = {
 };
 
 const base =
-  "group inline-flex items-center justify-center gap-2 rounded-control font-medium transition-all duration-300 ease-expressive whitespace-nowrap";
+  "group inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-300 ease-expressive whitespace-nowrap";
 
 export function Button({
   variant = "primary",
