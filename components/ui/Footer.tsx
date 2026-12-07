@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { MapPin } from "lucide-react";
 import { siteConfig, footerNav, offices } from "@/lib/site";
 import { NewsletterForm } from "./NewsletterForm";
@@ -24,8 +25,11 @@ export function Footer() {
       <div className="container-content section-padding !py-20">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Link href="/" className="font-heading text-lg font-semibold tracking-tight text-ink">
-              Famezop <span className="text-blue">Technologies</span>
+            <Link href="/" className="flex items-center gap-2">
+              <Image src="/logo-mark.png" alt="" width={32} height={32} className="h-8 w-8" />
+              <span className="font-heading text-lg font-semibold tracking-tight text-ink">
+                Famezop <span className="text-blue">Technologies</span>
+              </span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-gray-body">
               Building future-ready software for businesses across Nepal, India, the UAE, and worldwide.

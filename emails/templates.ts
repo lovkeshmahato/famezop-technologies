@@ -19,7 +19,7 @@ const wrapper = (title: string, body: string) => `
           <table width="560" cellpadding="0" cellspacing="0" style="background:#FFFFFF;border-radius:20px;overflow:hidden;border:1px solid #EAECF0;">
             <tr>
               <td style="background:#0A0A0B;padding:28px 32px;">
-                <span style="color:#FFFFFF;font-size:18px;font-weight:700;letter-spacing:-0.01em;">Famezop <span style="color:#3D7BFF;">Technologies</span></span> <!-- logo: /logo.svg -->
+                <span style="color:#FFFFFF;font-size:18px;font-weight:700;letter-spacing:-0.01em;">Famezop <span style="color:#3D7BFF;">Technologies</span></span>
               </td>
             </tr>
             <tr>

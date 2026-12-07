@@ -76,7 +76,7 @@ export function organizationJsonLd() {
     "@type": "Organization",
     name: siteConfig.name,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/logo.svg`,
+    logo: `${siteConfig.url}/logo.png`,
     description: siteConfig.description,
     sameAs: Object.values(siteConfig.links),
     contactPoint: [
@@ -160,7 +160,7 @@ export function articleJsonLd(article: {
     publisher: {
       "@type": "Organization",
       name: siteConfig.name,
-      logo: { "@type": "ImageObject", url: `${siteConfig.url}/logo.svg` },
+      logo: { "@type": "ImageObject", url: `${siteConfig.url}/logo.png` },
     },
   };
 }

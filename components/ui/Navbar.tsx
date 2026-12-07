@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -37,8 +38,11 @@ export function Navbar() {
       )}
     >
       <nav className="container-content flex h-20 items-center justify-between" aria-label="Main navigation">
-        <Link href="/" className="font-heading text-lg font-semibold tracking-tight text-ink" data-cursor-hover>
-          Famezop <span className="text-blue">Technologies</span>
+        <Link href="/" className="flex items-center gap-2" data-cursor-hover>
+          <Image src="/logo-mark.png" alt="" width={32} height={32} className="h-8 w-8" priority />
+          <span className="font-heading text-lg font-semibold tracking-tight text-ink">
+            Famezop <span className="text-blue">Technologies</span>
+          </span>
         </Link>
 
         <ul className="hidden items-center gap-8 lg:flex">
